@@ -1,16 +1,13 @@
 {
-  "name": "redz-converter-bot",
+  "name": "discord-obfuscator-bot",
   "version": "1.0.0",
-  "description": "Bot de conversão de scripts para REDz Library",
+  "description": "Bot para ofuscar scripts",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
   },
   "dependencies": {
     "discord.js": "^14.14.1",
-    "express": "^4.19.2"
-  },
-  "engines": {
-    "node": ">=18.0.0"
+    "javascript-obfuscator": "^4.1.0"
   }
 }
